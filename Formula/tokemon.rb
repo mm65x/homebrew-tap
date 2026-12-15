@@ -1,28 +1,28 @@
 class Tokemon < Formula
   desc "Unified LLM token usage tracking across all providers"
   homepage "https://github.com/mm65x/tokemon"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mm65x/tokemon/releases/download/v0.8.0/tokemon-aarch64-apple-darwin.tar.gz"
-      sha256 "71b29e676b2d16c22b99a97519f52a9a16cd17d364fcd39a1544ee222334ea04"
+      url "https://github.com/mm65x/tokemon/releases/download/v0.8.1/tokemon-aarch64-apple-darwin.tar.gz"
+      sha256 "604d93aafb386c70718613f8f41254f596c4d9982079467dfd914905e35fb629"
     end
     on_intel do
-      url "https://github.com/mm65x/tokemon/releases/download/v0.8.0/tokemon-x86_64-apple-darwin.tar.gz"
-      sha256 "375de75b7dee056cafe3b498fb3e3ff8991b4fed30deb9f2d0ccca379904217e"
+      url "https://github.com/mm65x/tokemon/releases/download/v0.8.1/tokemon-x86_64-apple-darwin.tar.gz"
+      sha256 "6f05ea0df596303224b13ab58cf7621a4ceb4937a787c8f2a25aa03177d7aadf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mm65x/tokemon/releases/download/v0.8.0/tokemon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "44ffb58cfa4fc25fc1df6539d0054108155a48d66456a088606e81dcdcb412df"
+      url "https://github.com/mm65x/tokemon/releases/download/v0.8.1/tokemon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "10a6873fd29c0f25f393082d9f72fc3b2913512af4b6ce8b5eb96921d47ac167"
     end
     on_intel do
-      url "https://github.com/mm65x/tokemon/releases/download/v0.8.0/tokemon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f66d4e6c7572f06cb6abc0a017113c47fb8ee63d32d09989d50af2045bc834cc"
+      url "https://github.com/mm65x/tokemon/releases/download/v0.8.1/tokemon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b2b5fb46711f490f6468d57065d9432588a8fbb28ea267d558b57b8c1f49285a"
     end
   end
 
